@@ -23,7 +23,7 @@ TASK_MODELS = {
 BASELINE_MODEL = os.getenv("GROQ_BASELINE_MODEL", "openai/gpt-oss-20b")
 FALLBACK_MODEL = os.getenv(
     "GEMINI_FALLBACK_MODEL",
-    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
 )
 
 MAX_RETRIES = int(os.getenv("MAX_RETRIES", "2"))
